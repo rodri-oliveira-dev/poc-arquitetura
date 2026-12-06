@@ -4,7 +4,7 @@
 [![Tests](https://img.shields.io/github/actions/workflow/status/rodri-oliveira-dev/poc-arquitetura/dotnet.yml?branch=main&label=tests)](https://github.com/rodri-oliveira-dev/poc-arquitetura/actions/workflows/dotnet.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=rodri-oliveira-dev_poc-arquitetura&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=rodri-oliveira-dev_poc-arquitetura)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=rodri-oliveira-dev_poc-arquitetura&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=rodri-oliveira-dev_poc-arquitetura)
-[![Architecture Docs](https://img.shields.io/github/actions/workflow/status/rodri-oliveira-dev/poc-arquitetura/pages-architecture.yml?branch=main&label=architecture%20docs)](https://rodri-oliveira-dev.github.io/poc-arquitetura/)
+[![Architecture Docs](https://img.shields.io/github/actions/workflow/status/rodri-oliveira-dev/poc-arquitetura/pages-architecture.yml?branch=main&label=architecture%20docs)](https://rodrioliveira.com/poc-arquitetura/)
 
 POC educacional de microserviços em .NET para estudar arquitetura de software com código real: Clean Architecture, DDD, PostgreSQL, Kafka, Outbox, Inbox, JWT/JWKS com Keycloak, observabilidade, segurança, contratos e testes automatizados.
 
@@ -157,7 +157,7 @@ OBSERVABILITY=true ./scripts/local/start-stack.sh
 | Arquitetural | [Arquitetura](docs/architecture/README.md): `systemLandscape` -> container view -> component view -> dynamic view -> `localCoreDeployment` -> overlay quando necessário -> [ADRs](docs/adrs/README.md) |
 | Operacional | [Observabilidade](docs/observability.md) -> [Runbook de recuperação](docs/operations/event-recovery-runbook.md) -> [DLQ](docs/operations/dlq-strategy.md) -> [Replay](docs/operations/replay-strategy.md) |
 
-O índice completo fica em [docs/README.md](docs/README.md). A documentação visual LikeC4 publicada fica em <https://rodri-oliveira-dev.github.io/poc-arquitetura/>.
+O índice completo fica em [docs/README.md](docs/README.md). A documentação visual LikeC4 publicada fica em <https://rodrioliveira.com/poc-arquitetura/>.
 
 ## Documentos principais
 
