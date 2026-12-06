@@ -72,7 +72,7 @@ O repositorio deve ter GitHub Pages configurado para usar GitHub Actions como fo
 URL esperada:
 
 ```text
-https://rodri-oliveira-dev.github.io/poc-arquitetura/
+https://rodrioliveira.com/poc-arquitetura/
 ```
 
 ## Falhas comuns
