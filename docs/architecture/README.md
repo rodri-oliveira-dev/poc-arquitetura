@@ -439,7 +439,7 @@ npm run architecture:build
 O build grava a saida em `dist/architecture`. A publicacao no GitHub Pages e
 feita pelo workflow `architecture-pages`:
 
-<https://rodri-oliveira-dev.github.io/poc-arquitetura/>
+<https://rodrioliveira.com/poc-arquitetura/>
 
 Detalhes operacionais ficam em
 [`docs/development/github-pages.md`](../development/github-pages.md).
