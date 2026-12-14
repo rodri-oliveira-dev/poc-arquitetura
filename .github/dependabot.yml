@@ -17,6 +17,9 @@ updates:
     patterns:
       - "*"
     ignore:
+      # ADR-0112: migrate GitVersion 7 separately after clean restore and release validation.
+      - dependency-name: "gitversion.tool"
+        update-types: ["version-update:semver-major"]
       # Swashbuckle 10.x utiliza Microsoft.OpenApi 2.x.
       - dependency-name: "Microsoft.OpenApi"
         update-types: ["version-update:semver-major"]
