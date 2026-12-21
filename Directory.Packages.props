@@ -34,9 +34,9 @@
     <PackageVersion Include="OpenTelemetry.Exporter.Console" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.22.0" />
 
     <!-- Infra / EF Core / Postgres -->
     <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
@@ -44,7 +44,7 @@
     <PackageVersion Include="Microsoft.EntityFrameworkCore.InMemory" Version="10.0.16" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
     <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
-    <PackageVersion Include="Resend" Version="0.30.0" />
+    <PackageVersion Include="Resend" Version="0.33.0" />
 
     <!-- Extensions abstractions -->
     <PackageVersion Include="Microsoft.Extensions.Configuration.Abstractions" Version="11.0.1" />
@@ -80,7 +80,7 @@
     <PackageVersion Include="TngTech.ArchUnitNET.xUnitV3" Version="0.13.5" />
 
     <!-- Tools / YAML parsing -->
-    <PackageVersion Include="YamlDotNet" Version="18.1.1" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
     <!-- Security patches: GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89. -->
     <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <PackageVersion Include="System.Text.Json" Version="11.0.1" />
